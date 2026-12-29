@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfinder: find where to go next</title>
+  <meta name="description" content="An AI destination finder that researches climate, cost and fit, and lets you steer every step.">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <header class="top">
+    <div class="brand"><span class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor"/></svg></span>
+      <span class="brand-name">Wayfinder</span></div>
+    <div class="top-actions">
+      <span id="badges" class="badges"></span>
+      <button id="btn-trips" class="ghost" type="button" aria-haspopup="dialog">My trips</button>
+      <button id="btn-new" class="ghost" type="button">New trip</button>
+      <button id="btn-theme" class="icon" type="button" aria-label="Toggle dark mode">◐</button>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <aside id="drawer" class="drawer" hidden role="dialog" aria-label="My trips">
+    <div class="drawer-head"><h2>My trips</h2><button id="drawer-close" class="icon" aria-label="Close">✕</button></div>
+    <div id="drawer-list"></div>
+  </aside>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="login"><form method="dialog" id="login-form"><h2>Sign in</h2>
+    <p class="muted">This deployment is password protected.</p>
+    <input id="login-pw" type="password" placeholder="Password" autocomplete="current-password" required>
+    <p id="login-err" class="err" role="alert"></p><button class="primary" type="submit">Continue</button></form></dialog>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

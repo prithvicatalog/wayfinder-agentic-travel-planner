@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+mlruns/
+
+trace.txt
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+
+.streamlit/secrets.toml

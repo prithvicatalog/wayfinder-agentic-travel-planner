@@ -1,0 +1,856 @@
+{
+ "_note": "daily_usd is an editorial mid-range estimate per person per day (lodging, food, local transport; excludes flights). Replace with your own data for real use.",
+ "destinations": [
+  {
+   "id": "lisbon",
+   "name": "Lisbon",
+   "country": "Portugal",
+   "iso2": "PT",
+   "lat": 38.72,
+   "lon": -9.14,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "beach"
+   ],
+   "daily_usd": 110,
+   "wikivoyage_title": "Lisbon",
+   "blurb": "Lisbon, Portugal.",
+   "source_url": "https://en.wikivoyage.org/wiki/Lisbon"
+  },
+  {
+   "id": "porto",
+   "name": "Porto",
+   "country": "Portugal",
+   "iso2": "PT",
+   "lat": 41.15,
+   "lon": -8.61,
+   "tags": [
+    "city",
+    "food",
+    "culture",
+    "wine"
+   ],
+   "daily_usd": 95,
+   "wikivoyage_title": "Porto",
+   "blurb": "Porto, Portugal.",
+   "source_url": "https://en.wikivoyage.org/wiki/Porto"
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "Spain",
+   "iso2": "ES",
+   "lat": 41.39,
+   "lon": 2.17,
+   "tags": [
+    "city",
+    "beach",
+    "food",
+    "nightlife",
+    "culture"
+   ],
+   "daily_usd": 130,
+   "wikivoyage_title": "Barcelona",
+   "blurb": "Barcelona, Spain.",
+   "source_url": "https://en.wikivoyage.org/wiki/Barcelona"
+  },
+  {
+   "id": "seville",
+   "name": "Seville",
+   "country": "Spain",
+   "iso2": "ES",
+   "lat": 37.39,
+   "lon": -5.99,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "history"
+   ],
+   "daily_usd": 100,
+   "wikivoyage_title": "Seville",
+   "blurb": "Seville, Spain.",
+   "source_url": "https://en.wikivoyage.org/wiki/Seville"
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "country": "Italy",
+   "iso2": "IT",
+   "lat": 41.9,
+   "lon": 12.5,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "history"
+   ],
+   "daily_usd": 140,
+   "wikivoyage_title": "Rome",
+   "blurb": "Rome, Italy.",
+   "source_url": "https://en.wikivoyage.org/wiki/Rome"
+  },
+  {
+   "id": "florence",
+   "name": "Florence",
+   "country": "Italy",
+   "iso2": "IT",
+   "lat": 43.77,
+   "lon": 11.26,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "art"
+   ],
+   "daily_usd": 140,
+   "wikivoyage_title": "Florence",
+   "blurb": "Florence, Italy.",
+   "source_url": "https://en.wikivoyage.org/wiki/Florence"
+  },
+  {
+   "id": "amalfi-coast",
+   "name": "Amalfi Coast",
+   "country": "Italy",
+   "iso2": "IT",
+   "lat": 40.63,
+   "lon": 14.6,
+   "tags": [
+    "beach",
+    "scenic",
+    "food",
+    "luxury",
+    "romance"
+   ],
+   "daily_usd": 190,
+   "wikivoyage_title": "Amalfi Coast",
+   "blurb": "Amalfi Coast, Italy.",
+   "source_url": "https://en.wikivoyage.org/wiki/Amalfi_Coast"
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "country": "Greece",
+   "iso2": "GR",
+   "lat": 37.98,
+   "lon": 23.73,
+   "tags": [
+    "city",
+    "history",
+    "food",
+    "culture"
+   ],
+   "daily_usd": 105,
+   "wikivoyage_title": "Athens",
+   "blurb": "Athens, Greece.",
+   "source_url": "https://en.wikivoyage.org/wiki/Athens"
+  },
+  {
+   "id": "santorini",
+   "name": "Santorini",
+   "country": "Greece",
+   "iso2": "GR",
+   "lat": 36.39,
+   "lon": 25.46,
+   "tags": [
+    "beach",
+    "scenic",
+    "luxury",
+    "romance"
+   ],
+   "daily_usd": 190,
+   "wikivoyage_title": "Santorini",
+   "blurb": "Santorini, Greece.",
+   "source_url": "https://en.wikivoyage.org/wiki/Santorini"
+  },
+  {
+   "id": "dubrovnik",
+   "name": "Dubrovnik",
+   "country": "Croatia",
+   "iso2": "HR",
+   "lat": 42.65,
+   "lon": 18.09,
+   "tags": [
+    "beach",
+    "history",
+    "scenic"
+   ],
+   "daily_usd": 140,
+   "wikivoyage_title": "Dubrovnik",
+   "blurb": "Dubrovnik, Croatia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Dubrovnik"
+  },
+  {
+   "id": "prague",
+   "name": "Prague",
+   "country": "Czechia",
+   "iso2": "CZ",
+   "lat": 50.09,
+   "lon": 14.42,
+   "tags": [
+    "city",
+    "culture",
+    "nightlife",
+    "budget",
+    "history"
+   ],
+   "daily_usd": 85,
+   "wikivoyage_title": "Prague",
+   "blurb": "Prague, Czechia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Prague"
+  },
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "country": "Hungary",
+   "iso2": "HU",
+   "lat": 47.5,
+   "lon": 19.04,
+   "tags": [
+    "city",
+    "culture",
+    "nightlife",
+    "budget",
+    "relax"
+   ],
+   "daily_usd": 80,
+   "wikivoyage_title": "Budapest",
+   "blurb": "Budapest, Hungary.",
+   "source_url": "https://en.wikivoyage.org/wiki/Budapest"
+  },
+  {
+   "id": "vienna",
+   "name": "Vienna",
+   "country": "Austria",
+   "iso2": "AT",
+   "lat": 48.21,
+   "lon": 16.37,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "art"
+   ],
+   "daily_usd": 150,
+   "wikivoyage_title": "Vienna",
+   "blurb": "Vienna, Austria.",
+   "source_url": "https://en.wikivoyage.org/wiki/Vienna"
+  },
+  {
+   "id": "reykjavik",
+   "name": "Reykjavik",
+   "country": "Iceland",
+   "iso2": "IS",
+   "lat": 64.15,
+   "lon": -21.94,
+   "tags": [
+    "nature",
+    "adventure",
+    "scenic",
+    "hiking"
+   ],
+   "daily_usd": 210,
+   "wikivoyage_title": "Reykjavik",
+   "blurb": "Reykjavik, Iceland.",
+   "source_url": "https://en.wikivoyage.org/wiki/Reykjavik"
+  },
+  {
+   "id": "edinburgh",
+   "name": "Edinburgh",
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "lat": 55.95,
+   "lon": -3.19,
+   "tags": [
+    "city",
+    "history",
+    "culture"
+   ],
+   "daily_usd": 150,
+   "wikivoyage_title": "Edinburgh",
+   "blurb": "Edinburgh, United Kingdom.",
+   "source_url": "https://en.wikivoyage.org/wiki/Edinburgh"
+  },
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "country": "Netherlands",
+   "iso2": "NL",
+   "lat": 52.37,
+   "lon": 4.9,
+   "tags": [
+    "city",
+    "culture",
+    "art"
+   ],
+   "daily_usd": 165,
+   "wikivoyage_title": "Amsterdam",
+   "blurb": "Amsterdam, Netherlands.",
+   "source_url": "https://en.wikivoyage.org/wiki/Amsterdam"
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "country": "France",
+   "iso2": "FR",
+   "lat": 48.86,
+   "lon": 2.35,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "romance",
+    "art"
+   ],
+   "daily_usd": 175,
+   "wikivoyage_title": "Paris",
+   "blurb": "Paris, France.",
+   "source_url": "https://en.wikivoyage.org/wiki/Paris"
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "country": "Turkey",
+   "iso2": "TR",
+   "lat": 41.01,
+   "lon": 28.98,
+   "tags": [
+    "city",
+    "history",
+    "food",
+    "culture",
+    "budget",
+    "shopping"
+   ],
+   "daily_usd": 80,
+   "wikivoyage_title": "Istanbul",
+   "blurb": "Istanbul, Turkey.",
+   "source_url": "https://en.wikivoyage.org/wiki/Istanbul"
+  },
+  {
+   "id": "marrakech",
+   "name": "Marrakech",
+   "country": "Morocco",
+   "iso2": "MA",
+   "lat": 31.63,
+   "lon": -7.99,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "shopping",
+    "budget"
+   ],
+   "daily_usd": 70,
+   "wikivoyage_title": "Marrakech",
+   "blurb": "Marrakech, Morocco.",
+   "source_url": "https://en.wikivoyage.org/wiki/Marrakech"
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "country": "Egypt",
+   "iso2": "EG",
+   "lat": 30.04,
+   "lon": 31.24,
+   "tags": [
+    "city",
+    "history",
+    "culture",
+    "budget"
+   ],
+   "daily_usd": 65,
+   "wikivoyage_title": "Cairo",
+   "blurb": "Cairo, Egypt.",
+   "source_url": "https://en.wikivoyage.org/wiki/Cairo"
+  },
+  {
+   "id": "cape-town",
+   "name": "Cape Town",
+   "country": "South Africa",
+   "iso2": "ZA",
+   "lat": -33.92,
+   "lon": 18.42,
+   "tags": [
+    "nature",
+    "city",
+    "wine",
+    "adventure",
+    "beach",
+    "hiking"
+   ],
+   "daily_usd": 90,
+   "wikivoyage_title": "Cape Town",
+   "blurb": "Cape Town, South Africa.",
+   "source_url": "https://en.wikivoyage.org/wiki/Cape_Town"
+  },
+  {
+   "id": "zanzibar",
+   "name": "Zanzibar",
+   "country": "Tanzania",
+   "iso2": "TZ",
+   "lat": -6.16,
+   "lon": 39.2,
+   "tags": [
+    "beach",
+    "culture",
+    "relax"
+   ],
+   "daily_usd": 100,
+   "wikivoyage_title": "Zanzibar",
+   "blurb": "Zanzibar, Tanzania.",
+   "source_url": "https://en.wikivoyage.org/wiki/Zanzibar"
+  },
+  {
+   "id": "dubai",
+   "name": "Dubai",
+   "country": "United Arab Emirates",
+   "iso2": "AE",
+   "lat": 25.2,
+   "lon": 55.27,
+   "tags": [
+    "city",
+    "luxury",
+    "shopping",
+    "beach",
+    "family"
+   ],
+   "daily_usd": 220,
+   "wikivoyage_title": "Dubai",
+   "blurb": "Dubai, United Arab Emirates.",
+   "source_url": "https://en.wikivoyage.org/wiki/Dubai"
+  },
+  {
+   "id": "tbilisi",
+   "name": "Tbilisi",
+   "country": "Georgia",
+   "iso2": "GE",
+   "lat": 41.72,
+   "lon": 44.79,
+   "tags": [
+    "city",
+    "food",
+    "wine",
+    "budget",
+    "culture"
+   ],
+   "daily_usd": 60,
+   "wikivoyage_title": "Tbilisi",
+   "blurb": "Tbilisi, Georgia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Tbilisi"
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.01,
+   "lon": 135.77,
+   "tags": [
+    "culture",
+    "temples",
+    "food",
+    "nature",
+    "history"
+   ],
+   "daily_usd": 140,
+   "wikivoyage_title": "Kyoto",
+   "blurb": "Kyoto, Japan.",
+   "source_url": "https://en.wikivoyage.org/wiki/Kyoto"
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "country": "Japan",
+   "iso2": "JP",
+   "lat": 35.68,
+   "lon": 139.69,
+   "tags": [
+    "city",
+    "food",
+    "culture",
+    "nightlife",
+    "shopping"
+   ],
+   "daily_usd": 150,
+   "wikivoyage_title": "Tokyo",
+   "blurb": "Tokyo, Japan.",
+   "source_url": "https://en.wikivoyage.org/wiki/Tokyo"
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "country": "South Korea",
+   "iso2": "KR",
+   "lat": 37.57,
+   "lon": 126.98,
+   "tags": [
+    "city",
+    "food",
+    "nightlife",
+    "culture",
+    "shopping"
+   ],
+   "daily_usd": 110,
+   "wikivoyage_title": "Seoul",
+   "blurb": "Seoul, South Korea.",
+   "source_url": "https://en.wikivoyage.org/wiki/Seoul"
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "iso2": "TH",
+   "lat": 13.76,
+   "lon": 100.5,
+   "tags": [
+    "city",
+    "food",
+    "nightlife",
+    "budget",
+    "culture",
+    "shopping"
+   ],
+   "daily_usd": 60,
+   "wikivoyage_title": "Bangkok",
+   "blurb": "Bangkok, Thailand.",
+   "source_url": "https://en.wikivoyage.org/wiki/Bangkok"
+  },
+  {
+   "id": "chiang-mai",
+   "name": "Chiang Mai",
+   "country": "Thailand",
+   "iso2": "TH",
+   "lat": 18.79,
+   "lon": 98.98,
+   "tags": [
+    "nature",
+    "culture",
+    "budget",
+    "food",
+    "adventure",
+    "temples"
+   ],
+   "daily_usd": 45,
+   "wikivoyage_title": "Chiang Mai",
+   "blurb": "Chiang Mai, Thailand.",
+   "source_url": "https://en.wikivoyage.org/wiki/Chiang_Mai"
+  },
+  {
+   "id": "phuket",
+   "name": "Phuket",
+   "country": "Thailand",
+   "iso2": "TH",
+   "lat": 7.88,
+   "lon": 98.39,
+   "tags": [
+    "beach",
+    "nightlife",
+    "relax"
+   ],
+   "daily_usd": 80,
+   "wikivoyage_title": "Phuket",
+   "blurb": "Phuket, Thailand.",
+   "source_url": "https://en.wikivoyage.org/wiki/Phuket"
+  },
+  {
+   "id": "bali",
+   "name": "Bali",
+   "country": "Indonesia",
+   "iso2": "ID",
+   "lat": -8.41,
+   "lon": 115.19,
+   "tags": [
+    "beach",
+    "culture",
+    "nature",
+    "relax",
+    "budget",
+    "temples"
+   ],
+   "daily_usd": 65,
+   "wikivoyage_title": "Bali",
+   "blurb": "Bali, Indonesia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Bali"
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "country": "Vietnam",
+   "iso2": "VN",
+   "lat": 21.03,
+   "lon": 105.85,
+   "tags": [
+    "city",
+    "food",
+    "culture",
+    "budget",
+    "history"
+   ],
+   "daily_usd": 40,
+   "wikivoyage_title": "Hanoi",
+   "blurb": "Hanoi, Vietnam.",
+   "source_url": "https://en.wikivoyage.org/wiki/Hanoi"
+  },
+  {
+   "id": "siem-reap",
+   "name": "Siem Reap",
+   "country": "Cambodia",
+   "iso2": "KH",
+   "lat": 13.36,
+   "lon": 103.86,
+   "tags": [
+    "history",
+    "culture",
+    "budget",
+    "temples"
+   ],
+   "daily_usd": 50,
+   "wikivoyage_title": "Siem Reap",
+   "blurb": "Siem Reap, Cambodia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Siem_Reap"
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "iso2": "SG",
+   "lat": 1.35,
+   "lon": 103.82,
+   "tags": [
+    "city",
+    "food",
+    "family",
+    "shopping"
+   ],
+   "daily_usd": 190,
+   "wikivoyage_title": "Singapore",
+   "blurb": "Singapore, Singapore.",
+   "source_url": "https://en.wikivoyage.org/wiki/Singapore"
+  },
+  {
+   "id": "goa",
+   "name": "Goa",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 15.3,
+   "lon": 74.12,
+   "tags": [
+    "beach",
+    "nightlife",
+    "relax",
+    "budget"
+   ],
+   "daily_usd": 45,
+   "wikivoyage_title": "Goa",
+   "blurb": "Goa, India.",
+   "source_url": "https://en.wikivoyage.org/wiki/Goa"
+  },
+  {
+   "id": "jaipur",
+   "name": "Jaipur",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 26.91,
+   "lon": 75.79,
+   "tags": [
+    "city",
+    "history",
+    "culture",
+    "shopping",
+    "budget"
+   ],
+   "daily_usd": 40,
+   "wikivoyage_title": "Jaipur",
+   "blurb": "Jaipur, India.",
+   "source_url": "https://en.wikivoyage.org/wiki/Jaipur"
+  },
+  {
+   "id": "kerala",
+   "name": "Kerala",
+   "country": "India",
+   "iso2": "IN",
+   "lat": 9.93,
+   "lon": 76.27,
+   "tags": [
+    "nature",
+    "relax",
+    "wellness",
+    "budget",
+    "scenic"
+   ],
+   "daily_usd": 50,
+   "wikivoyage_title": "Kerala",
+   "blurb": "Kerala, India.",
+   "source_url": "https://en.wikivoyage.org/wiki/Kerala"
+  },
+  {
+   "id": "galle",
+   "name": "Galle",
+   "country": "Sri Lanka",
+   "iso2": "LK",
+   "lat": 6.03,
+   "lon": 80.22,
+   "tags": [
+    "beach",
+    "history",
+    "relax",
+    "budget"
+   ],
+   "daily_usd": 55,
+   "wikivoyage_title": "Galle",
+   "blurb": "Galle, Sri Lanka.",
+   "source_url": "https://en.wikivoyage.org/wiki/Galle"
+  },
+  {
+   "id": "maldives",
+   "name": "Maldives",
+   "country": "Maldives",
+   "iso2": "MV",
+   "lat": 4.18,
+   "lon": 73.51,
+   "tags": [
+    "beach",
+    "luxury",
+    "romance",
+    "relax",
+    "diving"
+   ],
+   "daily_usd": 350,
+   "wikivoyage_title": "Maldives",
+   "blurb": "Maldives, Maldives.",
+   "source_url": "https://en.wikivoyage.org/wiki/Maldives"
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "country": "Australia",
+   "iso2": "AU",
+   "lat": -33.87,
+   "lon": 151.21,
+   "tags": [
+    "city",
+    "beach",
+    "nature",
+    "food"
+   ],
+   "daily_usd": 170,
+   "wikivoyage_title": "Sydney",
+   "blurb": "Sydney, Australia.",
+   "source_url": "https://en.wikivoyage.org/wiki/Sydney"
+  },
+  {
+   "id": "queenstown",
+   "name": "Queenstown",
+   "country": "New Zealand",
+   "iso2": "NZ",
+   "lat": -45.03,
+   "lon": 168.66,
+   "tags": [
+    "adventure",
+    "nature",
+    "scenic",
+    "hiking"
+   ],
+   "daily_usd": 170,
+   "wikivoyage_title": "Queenstown (New Zealand)",
+   "blurb": "Queenstown, New Zealand.",
+   "source_url": "https://en.wikivoyage.org/wiki/Queenstown_(New_Zealand)"
+  },
+  {
+   "id": "cusco",
+   "name": "Cusco",
+   "country": "Peru",
+   "iso2": "PE",
+   "lat": -13.53,
+   "lon": -71.97,
+   "tags": [
+    "history",
+    "adventure",
+    "nature",
+    "budget",
+    "hiking"
+   ],
+   "daily_usd": 70,
+   "wikivoyage_title": "Cusco",
+   "blurb": "Cusco, Peru.",
+   "source_url": "https://en.wikivoyage.org/wiki/Cusco"
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "country": "Mexico",
+   "iso2": "MX",
+   "lat": 19.43,
+   "lon": -99.13,
+   "tags": [
+    "city",
+    "food",
+    "culture",
+    "budget",
+    "art"
+   ],
+   "daily_usd": 75,
+   "wikivoyage_title": "Mexico City",
+   "blurb": "Mexico City, Mexico.",
+   "source_url": "https://en.wikivoyage.org/wiki/Mexico_City"
+  },
+  {
+   "id": "new-york",
+   "name": "New York City",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 40.71,
+   "lon": -74.01,
+   "tags": [
+    "city",
+    "culture",
+    "food",
+    "nightlife",
+    "shopping"
+   ],
+   "daily_usd": 260,
+   "wikivoyage_title": "New York City",
+   "blurb": "New York City, United States.",
+   "source_url": "https://en.wikivoyage.org/wiki/New_York_City"
+  },
+  {
+   "id": "vancouver",
+   "name": "Vancouver",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 49.28,
+   "lon": -123.12,
+   "tags": [
+    "city",
+    "nature",
+    "hiking",
+    "food"
+   ],
+   "daily_usd": 160,
+   "wikivoyage_title": "Vancouver",
+   "blurb": "Vancouver, Canada.",
+   "source_url": "https://en.wikivoyage.org/wiki/Vancouver"
+  },
+  {
+   "id": "banff",
+   "name": "Banff",
+   "country": "Canada",
+   "iso2": "CA",
+   "lat": 51.18,
+   "lon": -115.57,
+   "tags": [
+    "nature",
+    "adventure",
+    "scenic",
+    "hiking"
+   ],
+   "daily_usd": 190,
+   "wikivoyage_title": "Banff",
+   "blurb": "Banff, Canada.",
+   "source_url": "https://en.wikivoyage.org/wiki/Banff"
+  }
+ ]
+}

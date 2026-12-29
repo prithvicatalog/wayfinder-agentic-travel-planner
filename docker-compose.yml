@@ -1,0 +1,47 @@
+# Full local stack: Postgres+pgvector, three MCP tool servers (HTTP), and the app.
+#   docker compose up --build
+#   docker compose run --rm app python -m wayfinder.cli ingest      # once: build the knowledge base
+# App: http://localhost:8000   (reads NVIDIA_API_KEY etc. from .env; without a key it runs the offline fake LLM)
+x-mcp: &mcp
+  build: .
+  environment: &mcp-env
+    MCP_TRANSPORT: streamable-http
+    WF_USER_AGENT: "${WF_USER_AGENT:-Wayfinder/0.1 (contact: you@example.com)}"
+    WF_OFFLINE: ${WF_OFFLINE:-}
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment: {POSTGRES_PASSWORD: postgres}
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U postgres"], interval: 5s, timeout: 3s, retries: 20}
+  mcp-geo:
+    <<: *mcp
+    command: ["python", "-m", "wayfinder.mcp_servers.geo_weather"]
+    environment: {<<: *mcp-env, MCP_PORT: "8101", MCP_ALLOWED_HOSTS: "mcp-geo:*"}
+  mcp-knowledge:
+    <<: *mcp
+    command: ["python", "-m", "wayfinder.mcp_servers.knowledge"]
+    environment: {<<: *mcp-env, MCP_PORT: "8102", MCP_ALLOWED_HOSTS: "mcp-knowledge:*"}
+  mcp-places:
+    <<: *mcp
+    command: ["python", "-m", "wayfinder.mcp_servers.places"]
+    environment: {<<: *mcp-env, MCP_PORT: "8103", MCP_ALLOWED_HOSTS: "mcp-places:*"}
+  app:
+    build: .
+    env_file: [{path: .env, required: false}]
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/postgres
+      WF_MCP_MODE: http
+      WF_MCP_HTTP_GEO: http://mcp-geo:8101/mcp
+      WF_MCP_HTTP_KNOWLEDGE: http://mcp-knowledge:8102/mcp
+      WF_MCP_HTTP_PLACES: http://mcp-places:8103/mcp
+    command: ["sh", "-c", "python -m wayfinder.cli db-init && python -m wayfinder.cli serve"]
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+      mcp-geo: {condition: service_started}
+      mcp-knowledge: {condition: service_started}
+      mcp-places: {condition: service_started}
+volumes:
+  pgdata:

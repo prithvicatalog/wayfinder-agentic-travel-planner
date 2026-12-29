@@ -1,0 +1,216 @@
+{
+ "_note": "Editorial relevance labels over the 46-destination catalog. They are a starting point: replace them with your own judgements before drawing conclusions.",
+ "queries": [
+  {
+   "query": "relaxed beach holiday with great seafood",
+   "interests": [
+    "beach",
+    "food",
+    "relax"
+   ],
+   "relevant": [
+    "lisbon",
+    "barcelona",
+    "amalfi-coast",
+    "phuket",
+    "bali",
+    "goa",
+    "galle",
+    "zanzibar"
+   ]
+  },
+  {
+   "query": "old city with museums, cathedrals and ancient history",
+   "interests": [
+    "history",
+    "culture"
+   ],
+   "relevant": [
+    "rome",
+    "athens",
+    "istanbul",
+    "cairo",
+    "prague",
+    "seville",
+    "florence",
+    "edinburgh",
+    "kyoto",
+    "jaipur"
+   ]
+  },
+  {
+   "query": "mountain trails, glaciers and wild scenery",
+   "interests": [
+    "hiking",
+    "nature",
+    "scenic"
+   ],
+   "relevant": [
+    "banff",
+    "reykjavik",
+    "queenstown",
+    "cusco",
+    "cape-town",
+    "vancouver"
+   ]
+  },
+  {
+   "query": "street food, markets and lively nightlife on a budget",
+   "interests": [
+    "food",
+    "nightlife",
+    "budget"
+   ],
+   "relevant": [
+    "bangkok",
+    "hanoi",
+    "istanbul",
+    "mexico-city",
+    "marrakech",
+    "prague",
+    "budapest",
+    "tbilisi",
+    "seoul"
+   ]
+  },
+  {
+   "query": "temples, tea houses and quiet traditions",
+   "interests": [
+    "temples",
+    "culture"
+   ],
+   "relevant": [
+    "kyoto",
+    "chiang-mai",
+    "siem-reap",
+    "bali",
+    "jaipur"
+   ]
+  },
+  {
+   "query": "romantic sunset views and fine dining for a honeymoon",
+   "interests": [
+    "romance",
+    "luxury",
+    "scenic"
+   ],
+   "relevant": [
+    "santorini",
+    "amalfi-coast",
+    "maldives",
+    "paris",
+    "dubrovnik"
+   ]
+  },
+  {
+   "query": "wine regions and vineyards with good food",
+   "interests": [
+    "wine",
+    "food"
+   ],
+   "relevant": [
+    "porto",
+    "tbilisi",
+    "cape-town",
+    "florence"
+   ]
+  },
+  {
+   "query": "adrenaline sports: bungee, hiking and diving",
+   "interests": [
+    "adventure"
+   ],
+   "relevant": [
+    "queenstown",
+    "banff",
+    "reykjavik",
+    "maldives",
+    "cusco",
+    "cape-town"
+   ]
+  },
+  {
+   "query": "shopping malls, skyscrapers and modern city luxury",
+   "interests": [
+    "shopping",
+    "luxury",
+    "city"
+   ],
+   "relevant": [
+    "dubai",
+    "singapore",
+    "tokyo",
+    "new-york",
+    "seoul"
+   ]
+  },
+  {
+   "query": "backwater houseboats, ayurveda and calm nature",
+   "interests": [
+    "relax",
+    "nature"
+   ],
+   "relevant": [
+    "kerala",
+    "galle",
+    "bali",
+    "chiang-mai"
+   ]
+  },
+  {
+   "query": "family friendly city with zoos, parks and easy transport",
+   "interests": [
+    "family"
+   ],
+   "relevant": [
+    "singapore",
+    "sydney",
+    "dubai",
+    "vancouver"
+   ]
+  },
+  {
+   "query": "art galleries, opera and classical music",
+   "interests": [
+    "art",
+    "culture"
+   ],
+   "relevant": [
+    "vienna",
+    "paris",
+    "florence",
+    "amsterdam",
+    "prague",
+    "new-york"
+   ]
+  },
+  {
+   "query": "cheap tropical islands to unwind",
+   "interests": [
+    "beach",
+    "relax",
+    "budget"
+   ],
+   "relevant": [
+    "goa",
+    "galle",
+    "bali",
+    "zanzibar",
+    "phuket"
+   ]
+  },
+  {
+   "query": "colourful markets, spices and desert architecture",
+   "interests": [
+    "shopping",
+    "history"
+   ],
+   "relevant": [
+    "marrakech",
+    "jaipur",
+    "istanbul",
+    "cairo"
+   ]
+  }
+ ]
+}
