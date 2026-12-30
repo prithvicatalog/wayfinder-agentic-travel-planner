@@ -133,7 +133,18 @@ if pending.get("notice"):
 kind = pending["type"]
 if kind == "clarify":
     with st.form("clarify"):
-        answers = {q["field"]: st.text_input(q["question"]) for q in pending["questions"]}
+        months = ["January", "February", "March", "April", "May", "June", "July", "August",
+                  "September", "October", "November", "December"]
+        answers = {}
+        for q in pending["questions"]:
+            field, label = q["field"], q["question"]
+            if field == "month":  # the graph needs numbers, not words like "March"
+                picked = st.selectbox(label, months, index=None)
+                answers[field] = months.index(picked) + 1 if picked else None
+            elif field == "duration_days":
+                answers[field] = st.number_input(label, min_value=1, max_value=60, value=None, step=1)
+            else:
+                answers[field] = st.number_input(label, min_value=1, value=None, step=50)
         extra = st.text_input("Anything else?")
         if st.form_submit_button("Continue"):
             decide(**answers, text=extra)
