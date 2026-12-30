@@ -1,8 +1,10 @@
 """Streamlit front end for Wayfinder. It drives the same LangGraph graph as the FastAPI app."""
 import asyncio
+import logging
 import os
 import sys
 import threading
+import time
 import uuid
 
 import streamlit as st
@@ -45,9 +47,10 @@ def backend():
         await pool.open(wait=True, timeout=30)
         saver = AsyncPostgresSaver(pool)
         await saver.setup()
+        await deps.llm.embed(["warm up"], "query")  # load the model now, not during the first search
         return deps, build_graph(deps, saver)
 
-    deps, graph = asyncio.run_coroutine_threadsafe(start(), loop).result(120)
+    deps, graph = asyncio.run_coroutine_threadsafe(start(), loop).result(900)  # first start downloads the model
     return loop, deps, graph
 
 
@@ -56,11 +59,27 @@ def wait(coro):
 
 
 def run(payload):
-    try:
-        with st.spinner("Working on it..."):
-            wait(graph.ainvoke(payload, config_for(st.session_state.tid)))
-    except Exception as e:  # noqa: BLE001  the checkpoint stays, so the step can be retried
-        st.session_state.error = str(e)[:300]
+    """Start a step in the background. A page rerun cannot cancel it or start it twice."""
+    if "job" not in st.session_state:
+        step = asyncio.wait_for(graph.ainvoke(payload, config_for(st.session_state.tid)), 600)
+        st.session_state.job = asyncio.run_coroutine_threadsafe(step, loop)
+        st.session_state.started = time.time()
+    st.rerun()
+
+
+def finish_job():
+    """Wait for the running step, then redraw with its result."""
+    job = st.session_state.get("job")
+    if job is None:
+        return
+    status = st.empty()
+    while not job.done():
+        status.info(f"Working on it... {int(time.time() - st.session_state.started)}s. Please wait, no need to click again.")
+        time.sleep(1)
+    del st.session_state.job
+    if e := job.exception():
+        logging.getLogger("wayfinder.streamlit").error("step failed", exc_info=e)
+        st.session_state.error = f"{type(e).__name__}: {e}"[:300]
     st.rerun()
 
 
@@ -81,6 +100,7 @@ if not st.session_state.get("ok"):
 
 st.title("🧭 Wayfinder")
 st.session_state.setdefault("tid", None)
+finish_job()
 if st.session_state.tid and st.button("New trip"):
     st.session_state.tid = None
     st.rerun()

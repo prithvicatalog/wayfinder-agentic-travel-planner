@@ -118,7 +118,7 @@ class NvidiaLLM:
                 from sentence_transformers import SentenceTransformer
 
                 log.info("loading %s (first run downloads it)", self.s.embed_model)
-                self._local = SentenceTransformer(self.s.embed_model, truncate_dim=self.s.embed_dimensions or None)
+                self._local = SentenceTransformer(self.s.embed_model, truncate_dim=self.s.embed_dimensions or None, model_kwargs={"dtype": "float32"})
             # Qwen uses an instruction prompt for queries only; passages are embedded as they are.
             kwargs = ({"prompt": "Represent this sentence for searching relevant passages: "} if "mxbai" in self.s.embed_model else {"prompt_name": "query"}) if input_type == "query" else {}
             return self._local.encode(texts, batch_size=8, normalize_embeddings=True, **kwargs).tolist()
